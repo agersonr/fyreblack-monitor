@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="subtitle">Phone Monitor</string>
+    <string name="settings">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_black">Black (FyreBlack)</string>
+    <string name="theme_white">White</string>
+    <string name="settings_language">Language</string>
+    <string name="close">Close</string>
+
+    <string name="tab_temperature">Temperature</string>
+    <string name="tab_battery">Battery</string>
+    <string name="tab_wifi">Wi-Fi</string>
+
+    <string name="battery_temperature">BATTERY TEMPERATURE</string>
+    <string name="temp_placeholder">--.- °C</string>
+    <string name="reading_sensor">Reading the sensor...</string>
+    <string name="session_min_max_empty">Session minimum and maximum: --</string>
+    <string name="session_min_max">Session minimum and maximum: %1$.1f °C  •  %2$.1f °C</string>
+    <string name="cpu_checking">Processor: checking...</string>
+    <string name="cpu_temp">Processor: %1$.1f °C</string>
+    <string name="cpu_unavailable">Processor: this device does not expose that reading.</string>
+    <string name="temp_guide_title">HOW TO READ THE TEMPERATURE</string>
+    <string name="temp_guide">Up to 35 °C: normal for everyday use.\n35 to 40 °C: warming up, common while gaming or charging.\n40 to 45 °C: hot, worth easing off a bit.\nAbove 45 °C: very hot, let the phone cool down.</string>
+    <string name="battery_read_failed">Could not read the battery.</string>
+    <string name="temp_normal">Normal for everyday use.</string>
+    <string name="temp_warming">Warming up. Common while gaming or charging.</string>
+    <string name="temp_hot">Hot. Worth easing off a bit.</string>
+    <string name="temp_too_hot">Very hot. Stop heavy use and let it cool down.</string>
+    <string name="temp_not_reported">The device did not report the temperature.</string>
+
+    <string name="battery">BATTERY</string>
+    <string name="reading_battery">Reading the battery...</string>
+    <string name="health">Health</string>
+    <string name="voltage">Voltage</string>
+    <string name="current">Current</string>
+    <string name="battery_guide_title">HOW TO READ THE BATTERY</string>
+    <string name="battery_guide">Current is the consumption right now: the higher it is, the faster the charge drops. Screen on and heavy gaming draw far more than an idle phone.\nVoltage near 4.2 V means a full battery; near 3.4 V, almost empty.</string>
+    <string name="charging">Charging%1$s</string>
+    <string name="plugged_ac"> on AC power</string>
+    <string name="plugged_usb"> over USB</string>
+    <string name="plugged_wireless"> wirelessly</string>
+    <string name="charge_full">Fully charged</string>
+    <string name="discharging">Discharging (unplugged)</string>
+    <string name="not_charging">Plugged in, not charging</string>
+    <string name="unknown_state">Unknown state</string>
+    <string name="not_reported">not reported</string>
+    <string name="health_good">Good</string>
+    <string name="health_overheat">Overheated</string>
+    <string name="health_dead">Dead</string>
+    <string name="health_over_voltage">Voltage too high</string>
+    <string name="health_cold">Too cold</string>
+    <string name="health_unknown">Not reported</string>
+
+    <string name="wifi_live">WI-FI LIVE</string>
+    <string name="reading_signal">Reading the signal...</string>
+    <string name="band_channel">Band / channel</string>
+    <string name="link_speed">Link speed</string>
+    <string name="network">Network</string>
+    <string name="phone_ip">Phone IP</string>
+    <string name="allow_wifi_reading">Allow Wi-Fi reading</string>
+    <string name="wifi_off">Wi-Fi is off.</string>
+    <string name="wifi_blocked">Connected, but Android blocked the reading. Allow the permission to see the signal.</string>
+    <string name="wifi_waiting">Connected, waiting for the signal reading...</string>
+    <string name="wifi_not_connected">No Wi-Fi network connected.</string>
+    <string name="quality_excellent">excellent</string>
+    <string name="quality_good">good</string>
+    <string name="quality_fair">fair</string>
+    <string name="quality_weak">weak</string>
+    <string name="quality_critical">critical</string>
+    <string name="signal_quality">%1$s signal  •  reference: -50 excellent, -70 weak</string>
+    <string name="link_tx_rx">  (send %1$d / receive %2$d)</string>
+    <string name="ssid_hidden">name hidden by Android</string>
+    <string name="channel">channel %1$d</string>
+
+    <string name="signal_history">SIGNAL HISTORY (LAST MINUTE)</string>
+    <string name="collecting_samples">Collecting samples every second...</string>
+    <string name="collecting">Collecting...</string>
+    <string name="history_stats">Average %1$d dBm  •  best %2$d dBm  •  worst %3$d dBm  •  %4$d samples</string>
+
+    <string name="footer">Updates every second while the app is open. Everything is read on the device itself: nothing leaves your phone.</string>
+
+    <string name="tab_apps">Apps</string>
+    <string name="foreground_app">FOREGROUND APP</string>
+    <string name="checking_apps">Checking...</string>
+    <string name="you_are_here">You are in it now. Previous app before this one: %1$s</string>
+    <string name="you_are_here_simple">You are in it now.</string>
+    <string name="in_foreground_for">In the foreground for %1$s</string>
+    <string name="screen_time_today">SCREEN TIME TODAY</string>
+    <string name="screen_time_total">Total today: %1$s</string>
+    <string name="recently_opened">RECENTLY OPENED</string>
+    <string name="usage_permission_title">PERMISSION NEEDED</string>
+    <string name="usage_permission_text">To show the foreground app, recent apps and screen time, Android requires usage access permission. Tap the button, find FyreBlack Monitor in the list and allow it. Nothing leaves your phone.</string>
+    <string name="allow_usage_access">Allow usage access</string>
+    <string name="no_usage_data">No usage data to show yet today.</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="duration_s">%1$d s</string>
+    <string name="last_used_at">last used at %1$s</string>
+
+    <string name="active_apps">RECENTLY ACTIVE</string>
+    <string name="active_apps_note">Android does not expose the true process list of other apps. This list shows apps that were in the foreground in the last 6 hours and are probably still in memory. “Close” asks Android to end the app in the background; if it comes back, use “Force stop”. Closing does not remove the card from the phone recents, and system apps may ignore the close request.</string>
+    <string name="active_at">active at %1$s</string>
+    <string name="close_app">Close</string>
+    <string name="force_stop">Force stop</string>
+    <string name="close_requested">Close request sent to %1$s.</string>
+    <string name="no_active_apps">No recently active apps.</string>
+
+    <string name="closing">Closing...</string>
+    <string name="app_closed_removed">%1$s closed and removed from the list.</string>
+    <string name="app_reopened">%1$s reopened by itself. Use Force stop.</string>
+
+    <string name="refresh">Refresh</string>
+    <string name="refreshed">Refreshed just now.</string>
+
+    <string name="other_temperatures">OTHER TEMPERATURES</string>
+    <string name="thermal_state">System thermal state</string>
+    <string name="thermal_none">Normal</string>
+    <string name="thermal_light">Light</string>
+    <string name="thermal_moderate">Moderate</string>
+    <string name="thermal_severe">Severe</string>
+    <string name="thermal_critical">Critical</string>
+    <string name="thermal_emergency">Emergency</string>
+    <string name="thermal_shutdown">Shutting down from heat</string>
+    <string name="thermal_unknown">Not reported</string>
+    <string name="thermal_headroom">Thermal limit usage</string>
+    <string name="thermal_headroom_note">Near 100%% the phone starts reducing performance to cool down.</string>
+    <string name="device_sensors">Temperature sensors</string>
+    <string name="no_temp_sensors">No temperature sensors exposed by this device.</string>
+    <string name="thermal_zones">Readable thermal zones</string>
+    <string name="no_thermal_zones">The system blocks direct reading of thermal zones on this device, including the processor one.</string>
+
+    <string name="close_all">Close all</string>
+    <string name="close_all_title">Which apps to close?</string>
+    <string name="close_selected">Close selected</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_app_selected">No app selected.</string>
+    <string name="close_all_result">%1$d closed, %2$d reopened.</string>
+
+    <string name="cache_size">cache %1$s</string>
+    <string name="cache_total">Total cache in the list: %1$s</string>
+
+    <string name="search_diagnostic">Search: %1$d apps seen in the statistics, %2$d of them yours.</string>
+
+    <string name="system_app">system</string>
+
+    <string name="tab_network">Network</string>
+    <string name="network_tests">NETWORK TESTS</string>
+    <string name="gateway">Router (gateway)</string>
+    <string name="ping_router">Router ping</string>
+    <string name="ping_internet">Internet ping</string>
+    <string name="packet_loss">Packet loss</string>
+    <string name="jitter">Jitter</string>
+    <string name="download">Download</string>
+    <string name="upload">Upload</string>
+    <string name="run_full_test">Run full test</string>
+    <string name="run_ping_only">Ping only</string>
+    <string name="network_note">The full test uses about 35 MB of data. On the customer Wi-Fi it measures the local network and the internet; on mobile data it uses your plan.</string>
+    <string name="testing">Testing...</string>
+    <string name="testing_ping_router">Measuring router ping...</string>
+    <string name="testing_ping_internet">Measuring internet ping...</string>
+    <string name="testing_download">Measuring download...</string>
+    <string name="testing_upload">Measuring upload...</string>
+    <string name="test_done">Test finished.</string>
+    <string name="test_failed">Could not finish. Check the connection.</string>
+    <string name="no_gateway">Not detected</string>
+
+    <string name="desc_ping_router">Sending packets to the router %1$s to measure the local network...</string>
+    <string name="desc_ping_internet">Sending packets to the internet (1.1.1.1) to measure latency, loss and jitter...</string>
+    <string name="desc_download">Downloading test data to measure download speed...</string>
+    <string name="desc_upload">Uploading test data to measure upload speed...</string>
+
+    <string name="last_test">Last test: %1$s</string>
+
+    <string name="last_test_card">LAST TEST</string>
+    <string name="test_time">Time</string>
+
+    <string name="nav_temp">Temp.</string>
+    <string name="nav_apps">Apps</string>
+
+    <string name="wifi_scanner">WI-FI NETWORK SCANNER</string>
+    <string name="scan_networks">Scan networks</string>
+    <string name="scanning">Scanning nearby networks...</string>
+    <string name="scan_done">%1$d networks found.</string>
+    <string name="scan_throttled">Android limits repeated scans. Showing the last result; try again shortly.</string>
+    <string name="scan_empty">No networks found. Check that Wi-Fi and location are on.</string>
+    <string name="channel_suggestion">Suggested channel 2.4 GHz: %1$d  •  5 GHz: %2$d</string>
+    <string name="connected_network">connected</string>
+    <string name="hidden_network">(hidden network)</string>
+    <string name="channel_label">channel %1$d</string>
+    <string name="open_network">open</string>
+
+    <string name="location_permission_needed">To list networks, Android requires the location permission. It only reveals Wi-Fi network names; the monitor does not track where you are. Tap Scan networks and allow it.</string>
+    <string name="location_off">Phone location is off. Turn location on in quick settings and scan again; without it Android hides the networks.</string>
+
+    <string name="network_details">Network details</string>
+    <string name="connect">Connect</string>
+    <string name="ssid">Name (SSID)</string>
+    <string name="bssid">BSSID (MAC)</string>
+    <string name="signal">Signal</string>
+    <string name="frequency">Frequency</string>
+    <string name="channel_width">Channel width</string>
+    <string name="security">Security</string>
+    <string name="capabilities">Capabilities</string>
+    <string name="estimated_distance">Estimated distance</string>
+    <string name="dns">DNS</string>
+    <string name="wifi_password_hint">Network password (if needed)</string>
+    <string name="connecting">Requesting connection from Android. Confirm in the system dialog.</string>
+    <string name="connected_to">Connected to %1$s.</string>
+    <string name="connect_failed">Could not connect. Check the password and try again.</string>
+    <string name="password_needed">Type the network password to connect.</string>
+    <string name="already_connected">You are already connected to this network.</string>
+
+    <string name="check_update">Check for updates</string>
+    <string name="current_version">Current version: %1$s</string>
+    <string name="checking_update">Checking for updates...</string>
+    <string name="up_to_date">You are already on the latest version.</string>
+    <string name="update_available">Update available: version %1$s</string>
+    <string name="update_now">Download and update</string>
+    <string name="later">Later</string>
+    <string name="downloading_update">Downloading update...</string>
+    <string name="update_failed">Could not check or download the update. Check your connection and try again.</string>
+</resources>

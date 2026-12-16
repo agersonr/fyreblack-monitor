@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="subtitle">Monitor do Celular</string>
+    <string name="settings">Configurações</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_black">Preto (FyreBlack)</string>
+    <string name="theme_white">Branco</string>
+    <string name="settings_language">Idioma</string>
+    <string name="close">Fechar</string>
+
+    <string name="tab_temperature">Temperatura</string>
+    <string name="tab_battery">Bateria</string>
+    <string name="tab_wifi">Wi-Fi</string>
+
+    <string name="battery_temperature">TEMPERATURA DA BATERIA</string>
+    <string name="temp_placeholder">--,- °C</string>
+    <string name="reading_sensor">Lendo o sensor...</string>
+    <string name="session_min_max_empty">Mínima e máxima desta sessão: --</string>
+    <string name="session_min_max">Mínima e máxima desta sessão: %1$.1f °C  •  %2$.1f °C</string>
+    <string name="cpu_checking">Processador: verificando...</string>
+    <string name="cpu_temp">Processador: %1$.1f °C</string>
+    <string name="cpu_unavailable">Processador: o aparelho não libera essa leitura.</string>
+    <string name="temp_guide_title">COMO LER A TEMPERATURA</string>
+    <string name="temp_guide">Até 35 °C: normal no uso do dia a dia.\n35 a 40 °C: aquecendo, comum jogando ou carregando.\n40 a 45 °C: quente, vale aliviar o uso.\nAcima de 45 °C: muito quente, deixe o celular esfriar.</string>
+    <string name="battery_read_failed">Não foi possível ler a bateria.</string>
+    <string name="temp_normal">Normal para o uso do dia a dia.</string>
+    <string name="temp_warming">Aquecendo. Comum jogando ou carregando.</string>
+    <string name="temp_hot">Quente. Vale aliviar o uso um pouco.</string>
+    <string name="temp_too_hot">Muito quente. Pare o uso pesado e deixe esfriar.</string>
+    <string name="temp_not_reported">O aparelho não informou a temperatura.</string>
+
+    <string name="battery">BATERIA</string>
+    <string name="reading_battery">Lendo a bateria...</string>
+    <string name="health">Saúde</string>
+    <string name="voltage">Voltagem</string>
+    <string name="current">Corrente</string>
+    <string name="battery_guide_title">COMO LER A BATERIA</string>
+    <string name="battery_guide">Corrente é o consumo do momento: quanto maior, mais rápido a carga cai. Tela acesa e jogo pesado puxam bem mais que o celular parado.\nVoltagem perto de 4,2 V é bateria cheia; perto de 3,4 V, quase vazia.</string>
+    <string name="charging">Carregando%1$s</string>
+    <string name="plugged_ac"> na tomada</string>
+    <string name="plugged_usb"> pelo USB</string>
+    <string name="plugged_wireless"> sem fio</string>
+    <string name="charge_full">Carga completa</string>
+    <string name="discharging">Descarregando (fora da tomada)</string>
+    <string name="not_charging">Na tomada, sem carregar</string>
+    <string name="unknown_state">Estado desconhecido</string>
+    <string name="not_reported">não informado</string>
+    <string name="health_good">Boa</string>
+    <string name="health_overheat">Superaquecida</string>
+    <string name="health_dead">Morta</string>
+    <string name="health_over_voltage">Voltagem alta demais</string>
+    <string name="health_cold">Fria demais</string>
+    <string name="health_unknown">Não informada</string>
+
+    <string name="wifi_live">WI-FI AO VIVO</string>
+    <string name="reading_signal">Lendo o sinal...</string>
+    <string name="band_channel">Banda / canal</string>
+    <string name="link_speed">Velocidade do link</string>
+    <string name="network">Rede</string>
+    <string name="phone_ip">IP do celular</string>
+    <string name="allow_wifi_reading">Liberar leitura do Wi-Fi</string>
+    <string name="wifi_off">Wi-Fi desligado.</string>
+    <string name="wifi_blocked">Conectado, mas o Android bloqueou a leitura. Libere a permissão para ver o sinal.</string>
+    <string name="wifi_waiting">Conectado, aguardando a leitura do sinal...</string>
+    <string name="wifi_not_connected">Sem rede Wi-Fi conectada.</string>
+    <string name="quality_excellent">excelente</string>
+    <string name="quality_good">bom</string>
+    <string name="quality_fair">regular</string>
+    <string name="quality_weak">fraco</string>
+    <string name="quality_critical">crítico</string>
+    <string name="signal_quality">Sinal %1$s  •  referência: -50 excelente, -70 fraco</string>
+    <string name="link_tx_rx">  (envio %1$d / recepção %2$d)</string>
+    <string name="ssid_hidden">nome oculto pelo Android</string>
+    <string name="channel">canal %1$d</string>
+
+    <string name="signal_history">HISTÓRICO DO SINAL (ÚLTIMO MINUTO)</string>
+    <string name="collecting_samples">Coletando amostras a cada segundo...</string>
+    <string name="collecting">Coletando...</string>
+    <string name="history_stats">Média %1$d dBm  •  melhor %2$d dBm  •  pior %3$d dBm  •  %4$d amostras</string>
+
+    <string name="footer">Atualiza a cada segundo enquanto o aplicativo estiver aberto. Tudo é lido no próprio aparelho: nada sai do seu celular.</string>
+
+    <string name="tab_apps">Aplicativos</string>
+    <string name="foreground_app">APLICATIVO EM PRIMEIRO PLANO</string>
+    <string name="checking_apps">Verificando...</string>
+    <string name="you_are_here">Você está nele agora. Último aplicativo antes deste: %1$s</string>
+    <string name="you_are_here_simple">Você está nele agora.</string>
+    <string name="in_foreground_for">Em primeiro plano há %1$s</string>
+    <string name="screen_time_today">TEMPO DE TELA HOJE</string>
+    <string name="screen_time_total">Total de hoje: %1$s</string>
+    <string name="recently_opened">ABERTOS RECENTEMENTE</string>
+    <string name="usage_permission_title">PERMISSÃO NECESSÁRIA</string>
+    <string name="usage_permission_text">Para mostrar o aplicativo em primeiro plano, os recentes e o tempo de tela, o Android exige a permissão de acesso ao uso. Toque no botão, encontre o FyreBlack Monitor na lista e permita. Nada sai do seu celular.</string>
+    <string name="allow_usage_access">Liberar acesso ao uso</string>
+    <string name="no_usage_data">Ainda sem dados de uso para mostrar hoje.</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="duration_s">%1$d s</string>
+    <string name="last_used_at">último uso às %1$s</string>
+
+    <string name="active_apps">ATIVOS RECENTEMENTE</string>
+    <string name="active_apps_note">O Android não mostra a lista verdadeira de processos dos outros aplicativos. Esta lista mostra os que estiveram em primeiro plano nas últimas 6 horas e provavelmente ainda estão na memória. “Fechar” pede ao Android para encerrar o aplicativo em segundo plano; se ele voltar, use “Forçar parada”. Fechar não remove o cartão dos recentes do celular, e aplicativos do sistema podem ignorar o fechamento.</string>
+    <string name="active_at">ativo às %1$s</string>
+    <string name="close_app">Fechar</string>
+    <string name="force_stop">Forçar parada</string>
+    <string name="close_requested">Pedido de fechamento enviado para %1$s.</string>
+    <string name="no_active_apps">Nenhum aplicativo ativo recentemente.</string>
+
+    <string name="closing">Fechando...</string>
+    <string name="app_closed_removed">%1$s fechado e retirado da lista.</string>
+    <string name="app_reopened">%1$s voltou a abrir sozinho. Use Forçar parada.</string>
+
+    <string name="refresh">Atualizar</string>
+    <string name="refreshed">Atualizado agora.</string>
+
+    <string name="other_temperatures">OUTRAS TEMPERATURAS</string>
+    <string name="thermal_state">Estado térmico do sistema</string>
+    <string name="thermal_none">Normal</string>
+    <string name="thermal_light">Leve</string>
+    <string name="thermal_moderate">Moderado</string>
+    <string name="thermal_severe">Grave</string>
+    <string name="thermal_critical">Crítico</string>
+    <string name="thermal_emergency">Emergência</string>
+    <string name="thermal_shutdown">Desligando por calor</string>
+    <string name="thermal_unknown">Não informado</string>
+    <string name="thermal_headroom">Uso do limite térmico</string>
+    <string name="thermal_headroom_note">Perto de 100%% o celular começa a reduzir o desempenho para esfriar.</string>
+    <string name="device_sensors">Sensores de temperatura</string>
+    <string name="no_temp_sensors">Nenhum sensor de temperatura exposto pelo aparelho.</string>
+    <string name="thermal_zones">Zonas térmicas legíveis</string>
+    <string name="no_thermal_zones">O sistema bloqueia a leitura direta das zonas térmicas neste aparelho, incluindo a do processador.</string>
+
+    <string name="close_all">Fechar todos</string>
+    <string name="close_all_title">Quais aplicativos fechar?</string>
+    <string name="close_selected">Fechar selecionados</string>
+    <string name="cancel">Cancelar</string>
+    <string name="no_app_selected">Nenhum aplicativo selecionado.</string>
+    <string name="close_all_result">%1$d fechado(s), %2$d voltou(aram) a abrir.</string>
+
+    <string name="cache_size">cache %1$s</string>
+    <string name="cache_total">Cache somado da lista: %1$s</string>
+
+    <string name="search_diagnostic">Busca: %1$d aplicativos vistos nas estatísticas, %2$d deles seus.</string>
+
+    <string name="system_app">sistema</string>
+
+    <string name="tab_network">Rede</string>
+    <string name="network_tests">TESTES DE REDE</string>
+    <string name="gateway">Roteador (gateway)</string>
+    <string name="ping_router">Ping do roteador</string>
+    <string name="ping_internet">Ping da internet</string>
+    <string name="packet_loss">Perda de pacotes</string>
+    <string name="jitter">Jitter</string>
+    <string name="download">Download</string>
+    <string name="upload">Upload</string>
+    <string name="run_full_test">Iniciar teste completo</string>
+    <string name="run_ping_only">Só ping</string>
+    <string name="network_note">O teste completo usa cerca de 35 MB de dados. No Wi-Fi do cliente ele mede a rede local e a internet; nos dados móveis, consome do plano.</string>
+    <string name="testing">Testando...</string>
+    <string name="testing_ping_router">Medindo o ping do roteador...</string>
+    <string name="testing_ping_internet">Medindo o ping da internet...</string>
+    <string name="testing_download">Medindo o download...</string>
+    <string name="testing_upload">Medindo o upload...</string>
+    <string name="test_done">Teste concluído.</string>
+    <string name="test_failed">Não foi possível concluir. Verifique a conexão.</string>
+    <string name="no_gateway">Não detectado</string>
+
+    <string name="desc_ping_router">Enviando pacotes para o roteador %1$s para medir a rede local...</string>
+    <string name="desc_ping_internet">Enviando pacotes para a internet (1.1.1.1) para medir latência, perda e jitter...</string>
+    <string name="desc_download">Baixando dados de teste para medir a velocidade de download...</string>
+    <string name="desc_upload">Enviando dados de teste para medir a velocidade de upload...</string>
+
+    <string name="last_test">Último teste: %1$s</string>
+
+    <string name="last_test_card">ÚLTIMO TESTE</string>
+    <string name="test_time">Horário</string>
+
+    <string name="nav_temp">Temp.</string>
+    <string name="nav_apps">Apps</string>
+
+    <string name="wifi_scanner">SCANNER DE REDES WI-FI</string>
+    <string name="scan_networks">Escanear redes</string>
+    <string name="scanning">Escaneando redes ao redor...</string>
+    <string name="scan_done">%1$d redes encontradas.</string>
+    <string name="scan_throttled">O Android limita escaneamentos seguidos. Mostrando o último resultado; tente de novo em instantes.</string>
+    <string name="scan_empty">Nenhuma rede encontrada. Verifique se o Wi-Fi e a localização estão ligados.</string>
+    <string name="channel_suggestion">Canal sugerido 2,4 GHz: %1$d  •  5 GHz: %2$d</string>
+    <string name="connected_network">conectada</string>
+    <string name="hidden_network">(rede oculta)</string>
+    <string name="channel_label">canal %1$d</string>
+    <string name="open_network">aberta</string>
+
+    <string name="location_permission_needed">Para listar as redes, o Android exige a permissão de localização. Ela serve só para revelar os nomes das redes Wi-Fi; o monitor não rastreia onde você está. Toque em Escanear redes e permita.</string>
+    <string name="location_off">A localização do celular está desligada. Ligue a localização nas configurações rápidas e escaneie de novo; sem ela o Android esconde as redes.</string>
+
+    <string name="network_details">Detalhes da rede</string>
+    <string name="connect">Conectar</string>
+    <string name="ssid">Nome (SSID)</string>
+    <string name="bssid">BSSID (MAC)</string>
+    <string name="signal">Sinal</string>
+    <string name="frequency">Frequência</string>
+    <string name="channel_width">Largura do canal</string>
+    <string name="security">Segurança</string>
+    <string name="capabilities">Capacidades</string>
+    <string name="estimated_distance">Distância estimada</string>
+    <string name="dns">DNS</string>
+    <string name="wifi_password_hint">Senha da rede (se precisar)</string>
+    <string name="connecting">Pedindo conexão ao Android. Confirme na janela do sistema.</string>
+    <string name="connected_to">Conectado em %1$s.</string>
+    <string name="connect_failed">Não foi possível conectar. Confira a senha e tente de novo.</string>
+    <string name="password_needed">Digite a senha da rede para conectar.</string>
+    <string name="already_connected">Você já está conectado nesta rede.</string>
+
+    <string name="check_update">Verificar atualização</string>
+    <string name="current_version">Versão atual: %1$s</string>
+    <string name="checking_update">Procurando atualização...</string>
+    <string name="up_to_date">Você já está na versão mais recente.</string>
+    <string name="update_available">Atualização disponível: versão %1$s</string>
+    <string name="update_now">Baixar e atualizar</string>
+    <string name="later">Depois</string>
+    <string name="downloading_update">Baixando atualização...</string>
+    <string name="update_failed">Não foi possível verificar ou baixar a atualização. Confira a internet e tente de novo.</string>
+</resources>
